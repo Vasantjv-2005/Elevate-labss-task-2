@@ -34,6 +34,9 @@ elevate-labss-task-2/
 
 ## Getting Started
 
+## Live project 
+https://elevate-labss-task-2.vercel.app/
+
 ### Prerequisites
 
 - Modern web browser (Chrome, Firefox, Safari, Edge)
